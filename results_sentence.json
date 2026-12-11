@@ -1,0 +1,169 @@
+[
+  {
+    "question": "When was Chandrayaan-3 launched?",
+    "expected": "14 July 2023",
+    "answer": "Chandrayaan-3 was launched on 14 July 2023, at 14:35 IST.",
+    "sources": [
+      "chandrayaan3.txt",
+      "isro.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "On what date was Aditya-L1 launched?",
+    "expected": "Aditya-L1 was launched on 2 September 2023.",
+    "answer": "It was launched on 2 September 2023.",
+    "sources": [
+      "aditya_l1.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  },
+  {
+    "question": "Who was the project director of Aditya-L1?",
+    "expected": "Nigar Shaji was the project director of Aditya-L1.",
+    "answer": "Nigar Shaji was the project's director.",
+    "sources": [
+      "aditya_l1.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "How many scientific payloads does Aditya-L1 carry?",
+    "expected": "Aditya-L1 carries seven scientific payloads.",
+    "answer": "Aditya-L1 carries seven scientific payloads.",
+    "sources": [
+      "aditya_l1.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": false
+  },
+  {
+    "question": "What is the full form of VELC?",
+    "expected": "VELC stands for Visible Emission Line Coronagraph.",
+    "answer": "The full form of VELC is Visible Emission Line Coronagraph.",
+    "sources": [
+      "aditya_l1.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "At what time did Chandrayaan-3 touch down on the Moon?",
+    "expected": "Chandrayaan-3 touched down at 18:04 IST on 23 August 2023.",
+    "answer": "Chandrayaan-3 touched down on the Moon at 18:04 IST (12:34 UTC) on 23 August 2023.",
+    "sources": [
+      "chandrayaan3.txt",
+      "isro.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "What are the names of the Chandrayaan-3 lander and rover?",
+    "expected": "The lander is Vikram and the rover is Pragyan.",
+    "answer": "The names of the Chandrayaan-3 lander and rover are Vikram and Pragyan, respectively.",
+    "sources": [
+      "chandrayaan3.txt",
+      "isro.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "Which instrument on the Pragyan rover determines the elemental composition of lunar soil and rocks?",
+    "expected": "The Laser-induced breakdown spectroscopy (LIBS) instrument determines the elemental composition of lunar soil and rocks.",
+    "answer": "The Alpha Particle X-ray Spectrometer (APXS) onboard the Pragyan rover determines the elemental composition of lunar soil and rocks.",
+    "sources": [
+      "chandrayaan3.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": false
+  },
+  {
+    "question": "How many people is the Gaganyaan crew module designed to carry?",
+    "expected": "The Gaganyaan crew module is designed to carry a 3-member crew.",
+    "answer": "The Gaganyaan crew module is designed to carry a 3-member crew.",
+    "sources": [
+      "gaganyaan.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  },
+  {
+    "question": "What is the full form of SAKHI in the Gaganyaan mission?",
+    "expected": "SAKHI stands for Space-borne Assistant and Knowledge Hub for Crew Interaction.",
+    "answer": "The full form of SAKHI in the Gaganyaan mission is Space-borne Assistant and Knowledge Hub for Crew Interaction.",
+    "sources": [
+      "gaganyaan.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  },
+  {
+    "question": "Which organisation provides life support systems for the Gaganyaan mission?",
+    "expected": "The Defence Research and Development Organisation (DRDO) provides life support systems for the Gaganyaan mission.",
+    "answer": "The Defence Research and Development Organisation (DRDO) provides life support systems for the Gaganyaan mission.",
+    "sources": [
+      "gaganyaan.txt"
+    ],
+    "retrieved_top1": true,
+    "retrieved_top4": true
+  },
+  {
+    "question": "On what date was the Mars Orbiter Mission launched?",
+    "expected": "The Mars Orbiter Mission was launched on 5 November 2013.",
+    "answer": "The Mars Orbiter Mission was launched on 5 November 2013.",
+    "sources": [
+      "mars_orbiter_mission.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  },
+  {
+    "question": "How many scientific instruments did the Mars Orbiter Mission carry?",
+    "expected": "The Mars Orbiter Mission carried five scientific instruments.",
+    "answer": "The Mars Orbiter Mission carried five scientific instruments.",
+    "sources": [
+      "mars_orbiter_mission.txt",
+      "isro.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  },
+  {
+    "question": "Which launch vehicles were used for the Aditya-L1 and Chandrayaan-3 missions, respectively?",
+    "expected": "Aditya-L1 was launched using PSLV-C57, while Chandrayaan-3 was launched using LVM3 M4.",
+    "answer": "The launch vehicles used for the Aditya-L1 and Chandrayaan-3 missions are not specified in the provided context.",
+    "sources": [
+      "chandrayaan3.txt",
+      "isro.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": false
+  },
+  {
+    "question": "What is the capital city of China?",
+    "expected": "This information is not available in the provided documents.",
+    "answer": "I could not find this in the documents.",
+    "sources": [
+      "mars_orbiter_mission.txt",
+      "aditya_l1.txt",
+      "gaganyaan.txt"
+    ],
+    "retrieved_top1": null,
+    "retrieved_top4": null
+  },
+  {
+    "question": "Who was the project director of Chandrayaan-3?",
+    "expected": "P. Veeramuthuvel",
+    "answer": "P Veeramuthuvel was the project director of the Chandrayaan-3 mission.",
+    "sources": [
+      "chandrayaan3.txt"
+    ],
+    "retrieved_top1": false,
+    "retrieved_top4": true
+  }
+]
