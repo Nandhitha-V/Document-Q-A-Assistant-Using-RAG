@@ -8,7 +8,8 @@
       "isro.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "On what date was Aditya-L1 launched?",
@@ -18,7 +19,8 @@
       "aditya_l1.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "Who was the project director of Aditya-L1?",
@@ -28,7 +30,8 @@
       "aditya_l1.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "How many scientific payloads does Aditya-L1 carry?",
@@ -38,7 +41,8 @@
       "aditya_l1.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": false
+    "retrieved_top4": false,
+    "correct": true
   },
   {
     "question": "What is the full form of VELC?",
@@ -48,7 +52,8 @@
       "aditya_l1.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "At what time did Chandrayaan-3 touch down on the Moon?",
@@ -59,7 +64,8 @@
       "isro.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "What are the names of the Chandrayaan-3 lander and rover?",
@@ -70,7 +76,8 @@
       "isro.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "Which instrument on the Pragyan rover determines the elemental composition of lunar soil and rocks?",
@@ -80,7 +87,8 @@
       "chandrayaan3.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": false
+    "retrieved_top4": false,
+    "correct": false
   },
   {
     "question": "How many people is the Gaganyaan crew module designed to carry?",
@@ -90,7 +98,8 @@
       "gaganyaan.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "What is the full form of SAKHI in the Gaganyaan mission?",
@@ -100,7 +109,8 @@
       "gaganyaan.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "Which organisation provides life support systems for the Gaganyaan mission?",
@@ -110,7 +120,8 @@
       "gaganyaan.txt"
     ],
     "retrieved_top1": true,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "On what date was the Mars Orbiter Mission launched?",
@@ -120,7 +131,8 @@
       "mars_orbiter_mission.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "How many scientific instruments did the Mars Orbiter Mission carry?",
@@ -131,7 +143,8 @@
       "isro.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   },
   {
     "question": "Which launch vehicles were used for the Aditya-L1 and Chandrayaan-3 missions, respectively?",
@@ -142,7 +155,8 @@
       "isro.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": false
+    "retrieved_top4": false,
+    "correct": false
   },
   {
     "question": "What is the capital city of China?",
@@ -154,7 +168,8 @@
       "gaganyaan.txt"
     ],
     "retrieved_top1": null,
-    "retrieved_top4": null
+    "retrieved_top4": null,
+    "correct": true
   },
   {
     "question": "Who was the project director of Chandrayaan-3?",
@@ -164,6 +179,7 @@
       "chandrayaan3.txt"
     ],
     "retrieved_top1": false,
-    "retrieved_top4": true
+    "retrieved_top4": true,
+    "correct": true
   }
 ]
